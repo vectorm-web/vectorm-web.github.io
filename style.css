@@ -79,11 +79,10 @@ img {
 }
 
 .brand-logo {
-    width: 150px;
-    height: 150px;
-    object-fit: contain;
-    margin: 0 auto;
-    filter: brightness(0) invert(1);
+    width: auto;
+    height: 48px;
+    max-width: 100%;
+    margin: 0;
 }
 
 .brand-name {
