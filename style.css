@@ -87,7 +87,7 @@ img {
     width: auto;
     height: 90px;
     max-width: 100%;
-    margin: 0;
+    margin: 0 auto;
     object-fit: contain;
 }
 
